@@ -3,5 +3,6 @@ Allow: /
 Disallow: /oldpage/
 Disallow: /oldpage1/
 Disallow: /handoff/
+Disallow: /oldpage2/
 
 Sitemap: https://saturn1.ai/sitemap.xml

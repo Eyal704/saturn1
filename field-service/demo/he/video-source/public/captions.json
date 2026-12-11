@@ -1,0 +1,51 @@
+[
+  {
+    "text": "תקריב מתוך טיוטת הדוח בדמו.",
+    "startMs": 0,
+    "endMs": 4000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "פרטי האתר כבר בטופס. הבודק מוסיף את המדידות.",
+    "startMs": 4000,
+    "endMs": 10000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "התמונה, המיקום והממצא נשמרים עם הבדיקה.",
+    "startMs": 10000,
+    "endMs": 16000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "הטיוטה מרכזת את התוצאות, התמונה והממצא לבדיקת המשרד.",
+    "startMs": 16000,
+    "endMs": 22000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "חסר פרט? אפשר להחזיר את הבדיקה להשלמה.",
+    "startMs": 22000,
+    "endMs": 28000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "אישור הדוח אינו סוגר את הליקוי.",
+    "startMs": 28000,
+    "endMs": 34000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": "אפשר להשתמש בנתוני דוגמה ולראות את הדוח שנבנה מהם.",
+    "startMs": 34000,
+    "endMs": 40000,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

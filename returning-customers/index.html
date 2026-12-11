@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="he" dir="rtl" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<meta name="darkreader-lock">
+<title>לקוחות חוזרים · Saturn1</title>
+<meta name="description" content="לקוח שעשיתם לו התקנה, טיפול או תיקון יצטרך אתכם שוב. הודעה אישית בזמן הנכון, ועבודות חוזרות ליומן.">
+<link rel="alternate" hreflang="he" href="https://saturn1.ai/returning-customers/">
+<link rel="alternate" hreflang="en" href="https://saturn1.ai/returning-customers/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="Saturn1">
+<meta property="og:title" content="העבודה הבאה שלכם כבר ברשימת הלקוחות">
+<meta property="og:description" content="לקוח שעשיתם לו התקנה, טיפול או תיקון יצטרך אתכם שוב. כמה זה שווה אצלכם? יש מחשבון בסוף העמוד.">
+<meta property="og:url" content="https://saturn1.ai/returning-customers/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="/logo.svg">
+<link rel="stylesheet" href="base.css?v=2">
+<style>
+.brand{color:inherit;text-decoration:none}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.hero{background:radial-gradient(ellipse at 23% 0%,#faeaf0,transparent 38%),radial-gradient(ellipse at 76% 110%,#eaf2ed,transparent 34%),#fff;border-bottom:1px solid var(--line)}
+body{background:var(--bg)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ce607d;outline-offset:3px}
+.btn.pri:hover{background:var(--rose2);border-color:var(--rose2)}
+
+/* film */
+.film-sec{padding:36px 0 8px}
+.film{max-width:920px;margin:0 auto}
+.film video{width:100%;aspect-ratio:16/9;display:block;border-radius:16px;background:#2a1f24;box-shadow:0 18px 50px -24px #4825306b}
+.film figcaption{margin-top:9px;color:var(--muted);font-size:13.5px;text-align:center}
+
+/* sound familiar */
+.pattern{display:flex;gap:14px;align-items:flex-start;padding:18px 22px;margin-bottom:16px;border-color:var(--rose-b);background:var(--rose-t)}
+.pattern b{font-size:20px;font-weight:800;display:block}
+.pattern p{color:#3a3a40;margin-top:4px}
+.heard{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.hc{padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px}
+.hc h3{font-size:18px;font-weight:800}
+.hc blockquote{margin:0;padding:10px 14px;border-inline-start:3px solid var(--rose);background:var(--bg);border-radius:10px;font-size:15.5px;line-height:1.6;color:#2c2c30}
+.hc cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:4px}
+.hc .sys{margin-top:auto;font-size:15px;color:var(--rose2);font-weight:600;padding-top:8px;border-top:1px dashed var(--line)}
+
+/* groups with what they bring */
+.groups.g4{grid-template-columns:repeat(2,1fr)}
+.grp{display:flex;flex-direction:column}
+.grp ul{flex:1}
+.grp .eq{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--bg);font-size:14px;color:var(--muted);line-height:1.6}
+.grp .eq b{display:block;font-size:21px;color:var(--rose2)}
+.grp .eq.plain b{font-size:16px}
+.msum{margin-top:12px;text-align:center;color:var(--muted);font-size:14.5px}
+
+/* levels */
+.voices{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px;padding-inline-start:42px}
+.voices q{quotes:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px;color:#3a3a40}
+.voices q::before{content:"״"}.voices q::after{content:"״"}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lv{padding:20px}
+.lv .step{display:inline-flex;align-items:center;font-size:13.5px;font-weight:700;color:var(--rose);background:var(--rose-t);border:1px solid var(--rose-b);border-radius:999px;padding:3px 12px;margin-bottom:10px}
+.lv h3{font-size:20px;font-weight:800;margin-bottom:6px}
+.lv p{font-size:15.5px;color:#3a3a40}
+.lv .fit{margin-top:12px;font-size:14px;color:var(--muted)}
+.lv .bar{display:flex;gap:4px;margin-top:14px}
+.lv .bar i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.lv .bar i.on{background:var(--rose)}
+.rules{margin-top:14px;padding:14px 18px;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.rules svg{width:22px;height:22px;flex:none;color:var(--rose);margin-top:2px}
+
+/* whatsapp (customer's phone, Hebrew) */
+.screen.he{direction:rtl}
+.screen.he .wb.biz{border-top-left-radius:10px;border-top-right-radius:2px}
+.screen.he .wb.cust{border-top-right-radius:10px;border-top-left-radius:2px}
+.screen.he .wb .tk{text-align:left}
+.qr{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.qr span{display:block;text-align:center;color:#1f6fd1;font-weight:600;font-size:13.5px;padding:5px 0;border-top:1px solid #eee}
+.wa .need:first-child{margin-top:0}
+.need ol{margin:6px 0 0;padding-inline-start:20px;line-height:1.75;font-size:15px}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden}
+.cin{padding:24px 24px 18px}
+.cout{padding:24px;background:linear-gradient(160deg,var(--rose-t),#fff 70%);border-inline-start:1px solid var(--line)}
+.fld{margin-bottom:22px}
+.fld label{display:block;font-weight:800;font-size:16.5px;margin-bottom:2px}
+.fld .help{font-size:13.5px;color:var(--muted);margin-bottom:10px}
+.frow{display:flex;align-items:center;gap:14px}
+.frow input[type=range]{flex:1;accent-color:var(--rose);height:28px;cursor:pointer}
+.nbox{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:#fff;padding:0 10px;min-width:132px;direction:ltr}
+.nbox:focus-within{border-color:var(--rose);box-shadow:0 0 0 3px rgba(180,72,97,.14)}
+.nbox input{border:0;outline:0;font:inherit;font-weight:800;font-size:18px;width:100%;padding:9px 2px;background:none;color:var(--ink);text-align:right}
+.nbox span{color:var(--muted);font-weight:700}
+.olab{font-size:14px;font-weight:700;color:var(--muted)}
+.obig{font-size:48px;font-weight:800;color:var(--rose2);line-height:1.1;margin:4px 0 2px;letter-spacing:-.5px}
+.osub{font-size:14.5px;color:var(--muted)}
+.orow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.orow div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.orow b{display:block;font-size:22px;font-weight:800}
+.orow small{font-size:13px;color:var(--muted)}
+.oyear{background:#fff;border:1px solid var(--rose-b);border-radius:12px;padding:10px 12px;font-size:15px}
+.oyear b{color:var(--rose2)}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin-top:16px}
+.dots i{aspect-ratio:1;border-radius:50%;background:#f1dde3;transition:background .25s,transform .25s}
+.dots i.on{background:var(--rose);transform:scale(1.08)}
+.dcap{font-size:13px;color:var(--muted);margin-top:8px}
+.cnote{grid-column:1/-1;padding:12px 24px 16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);background:#fff}
+
+/* booking */
+.book{margin-top:22px;padding:28px 26px;text-align:center;background:#f3e1e6;border:1px solid var(--rose-b);border-radius:20px}
+.book h2{font-size:28px;font-weight:800}
+.book p{color:#3a3a40;margin:6px auto 18px;max-width:560px;font-size:17px}
+.book .btn{font-size:17px;padding:13px 26px}
+.book small{display:block;margin-top:10px;color:var(--muted);font-size:13.5px}
+
+@media(max-width:900px){
+ .heard,.levels,.groups.g4{grid-template-columns:1fr}
+ .voices{padding-inline-start:0}
+ .calc{grid-template-columns:1fr}
+ .cout{border-inline-start:0;border-top:1px solid var(--line)}
+ .obig{font-size:40px}
+}
+@media(max-width:560px){
+ .hero{padding:24px 0 28px}
+ .cta .btn{padding:11px 12px;font-size:16px}
+ .nbox{min-width:104px}
+ .cin,.cout{padding:20px 16px}
+ .frow{gap:10px}
+ .book{padding:24px 16px}
+ .book h2{font-size:23px}
+}
+.language-switch{color:var(--rose2);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;padding:8px 4px}
+.language-switch:hover{text-decoration:underline}
+.brand span{line-height:1.25}
+@media(max-width:500px){.brand span{font-size:15px}}
+</style>
+  <script defer src="https://reach.meeting-scheduled.com/site-analytics/track.js"></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="/he/" aria-label="Saturn1 — עמוד הבית"><img src="/logo.svg" width="30" height="30" alt=""><span>לקוחות חוזרים · <span dir="ltr">Saturn1</span></span></a>
+  <a class="language-switch" href="/returning-customers/en/" hreflang="en" lang="en">English</a>
+</div></div>
+
+<header class="hero"><div class="wrap hero-one">
+  <h1>העבודה הבאה שלכם<br><span>כבר ברשימת הלקוחות</span></h1>
+  <p class="lead">לקוח שעשיתם לו התקנה, טיפול או תיקון יצטרך אתכם שוב. התאריך של כל עבודה כבר רשום אצלכם, אז הודעה אישית בשמכם יוצאת לו בזמן הנכון, לפי מה שעשיתם אצלו. אתם מקבלים עבודות ביומן, בלי שמישהו במשרד יעבור על אקסל.</p>
+  <div class="chips">
+    <span class="chip">לפי <b>מה שעשיתם</b> אצל כל לקוח</span>
+    <span class="chip"><b>וואטסאפ</b> אישי, לא SMS</span>
+    <span class="chip">אתם <b>מחליטים</b> כמה אוטומטי</span>
+  </div>
+  <div class="cta"><a class="btn pri" href="#calc">למחשבון הכנסות</a><a class="btn" href="#film">לסרטון</a><a class="btn" href="#whatsapp">הדגמת וואטסאפ</a></div>
+</div></header>
+
+<main class="wrap">
+  <section id="film" class="film-sec" aria-label="הסרטון">
+    <figure class="film">
+      <video controls playsinline preload="none" controlslist="nodownload" poster="poster.jpg?v=1" aria-label="הסרטון: העבודה הבאה שלכם כבר ברשימה">
+        <source src="film.mp4?v=1" type="video/mp4">
+      </video>
+      <figcaption>הסרטון<span aria-hidden="true"> · </span>47 שניות</figcaption>
+    </figure>
+  </section>
+
+  <section id="whatsapp">
+    <div class="sec-h"><span class="sec-n">1</span><h2>מה הלקוח רואה בוואטסאפ?</h2></div>
+    <p class="sec-p">רונית מקבלת תזכורת לטיפול במזגנים ובוחרת מועד מתוך השיחה.</p>
+    <div class="wa">
+      <div>
+        <div class="wa-ctl"><button class="btn sm" id="waReset" type="button">מההתחלה</button></div>
+        <div class="phone reveal"><div class="screen he"><div class="wa-top"><i>ע</i><div>העסק שלכם<small>חשבון עסקי</small></div></div><div class="chat" id="chat"></div></div></div>
+      </div>
+      <div>
+        <div class="card need reveal"><b>מה קורה מאחורי ההודעה</b>
+          <ul>
+            <li>היא נכתבת לפי מה שרשום אצלכם: מה, מתי ובכמה.</li>
+            <li>הלקוח עונה בלחיצה או במילים שלו, והתשובה נכנסת לכרטיס.</li>
+            <li>מי שלא ענה מקבל עוד תזכורת אחת, לא יותר.</li>
+            <li>אחרי העבודה: תודה, ובקשה לביקורת בגוגל.</li>
+          </ul></div>
+        <div class="card need reveal"><b>איך מתחילים</b>
+          <ol>
+            <li>שולחים את רשימת הלקוחות. אקסל מספיק, או חיבור לתוכנה שלכם.</li>
+            <li>אומרים מה אתם מציעים ובכמה.</li>
+            <li>רואים את ההודעות על הלקוחות שלכם, ומאשרים לפני שמשהו יוצא.</li>
+          </ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="heard">
+    <div class="sec-h"><span class="sec-n">2</span><h2>נשמע מוכר?</h2></div>
+    <p class="sec-p">ככה בעלי חברות שירות ומנהלות משרד תיארו את הלקוחות הקודמים שלהם.</p>
+    <div class="card pattern reveal">
+      <div style="color:var(--rose)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 7h10M7 12h10M7 17h6"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></div>
+      <div><b>צריך להחזיר את מי שכבר שילם לכם.</b><p>מאות או אלפי לקוחות נאספו אצלכם לאורך השנים. לאף אחד במשרד אין זמן לעבור עליהם, אז הם מזמינים ממי שפנה אליהם ראשון.</p></div>
+    </div>
+    <div class="heard">
+      <div class="card hc reveal">
+        <h3>אין זמן לעבור על האקסל</h3>
+        <blockquote>כל חודש אני נכנסת לדוח ובודקת למי עשיתי טיפול, למי לא, למי צריך לחדש ביטוח.<cite>מנהלת שירות, חברת מיזוג אוויר</cite></blockquote>
+        <div class="sys">כל בוקר מחכה לכם רשימה מוכנה: למי מגיע מה, ומה עשיתם אצלו.</div>
+      </div>
+      <div class="card hc reveal">
+        <h3>לפנות בזמן, לא במבצע כללי</h3>
+        <blockquote>כשנגמרת לו האחריות, להרים אליו טלפון חודשיים-שלושה לפני ולהגיד: אלה ההצעות שלי.<cite>מנהלת שירות, חברת מיזוג אוויר</cite></blockquote>
+        <div class="sys">כל לקוח מקבל פנייה לפי התאריכים שלו: תחילת עונה, סוף אחריות, טיפול שהגיע זמנו.</div>
+      </div>
+      <div class="card hc reveal">
+        <h3>אישי, לא עוד SMS</h3>
+        <blockquote>את ה-SMS האלה אני זורקת לפח. מוואטסאפ יותר קשה להתעלם, זה יותר אישי.<cite>מנהלת שירות, חברת מיזוג אוויר</cite></blockquote>
+        <div class="sys">הודעה בוואטסאפ, עם השם שלו ומה שעשיתם אצלו. מייל כגיבוי.</div>
+      </div>
+      <div class="card hc reveal">
+        <h3>שהלקוח יישאר אצלכם</h3>
+        <blockquote>כשהאחריות מול היצרן נגמרת, אפשר להציע שירות שיכלול ביקור, בדיקה וניקוי פילטרים.<cite>בעל חברת מיזוג אוויר</cite></blockquote>
+        <div class="sys">תוכנית שירות אחרי האחריות, הנחה על יחידה נוספת, החלפה של ציוד ישן.</div>
+      </div>
+    </div>
+    <p class="sim">הציטוטים מתוך שיחות אמיתיות, מקוצרים ובלי שמות.</p>
+  </section>
+
+  <section id="flow">
+    <div class="sec-h"><span class="sec-n">3</span><h2>פנייה אחת, מהעבודה הקודמת לעבודה הבאה</h2></div>
+    <p class="sec-p">בחרו מה הלקוח ענה, ולחצו כדי לעבור שלב.</p>
+    <div class="card player">
+      <div class="scen" id="scen">
+        <button data-s="book" class="on">קובעת טיפול · מיזוג</button>
+        <button data-s="later">לא עכשיו · ניקוי</button>
+        <button data-s="you">רוצה לדבר איתכם · מכונות</button>
+        <button class="pp" id="restart">מההתחלה</button>
+        <button class="btn pri sm" id="nextStep">השלב הבא ←</button>
+      </div>
+      <div class="flow2" id="flowSteps">
+        <div class="nd start" data-k="start"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><span class="kick">נקודת ההתחלה</span><h3>ללקוח יש עבודה קודמת אצלכם</h3><p>המערכת יודעת מה עשיתם, מתי ובכמה, ומה מגיע לו עכשיו.</p></div>
+        <div class="v" data-on="1"></div>
+        <div class="nd" data-k="msg"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg></div><h3>הודעה אישית בוואטסאפ</h3><p>בשם העסק שלכם, עם השם שלו ומה שעשיתם אצלו.</p></div>
+        <div class="v split" data-on="2"></div>
+        <div class="split-label">שלוש אפשרויות:</div>
+        <div class="lanes2">
+          <div class="lane2" data-k="b1" style="--c:var(--green)"><span class="ltag">רוצה לקבוע</span><div class="lc"><h4>בוחר מועד</h4><p>מתוך הזמנים הפנויים שלכם, ישר מההודעה.</p></div></div>
+          <div class="lane2" data-k="b2" style="--c:#9d8a91"><span class="ltag">לא עכשיו</span><div class="lc"><h4>חוזרים מתי שביקש</h4><p>בלי ללחוץ. התזכורת הבאה נקבעת לבד.</p></div></div>
+          <div class="lane2" data-k="b3" style="--c:var(--purple)"><span class="ltag">צריך אתכם</span><div class="lc"><h4>עובר אליכם</h4><p>שאלה, תלונה או עבודה גדולה, עם כל מה שנאמר.</p></div></div>
+        </div>
+        <div class="v" data-on="3"></div>
+        <div class="nd rec" data-k="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h6l2 2h10v10H3z"/></svg></div><h3>כרטיס הלקוח מתעדכן לבד</h3><p>מה נשלח, מה ענה ומה הצעד הבא.</p></div>
+        <div class="v" data-on="4"></div>
+        <div class="nd" data-k="office"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3 id="lastT"></h3><p id="lastS"></p></div>
+      </div>
+      <div class="cap" id="cap"></div>
+      <div class="hint">לוחצים בכל מקום באזור הזה, או על החצים במקלדת, כדי לעבור שלב.</div>
+    </div>
+  </section>
+
+  <section id="groups">
+    <div class="sec-h"><span class="sec-n">4</span><h2>מי מקבל איזו פנייה, ומה זה מכניס</h2></div>
+    <p class="sec-p">כל לקוח מקבל הצעה לפי מה שרשום אצלכם. המספרים הם דוגמה. את שלכם מחשבים למטה.</p>
+    <div class="groups g4">
+      <div class="card grp reveal"><h3>הגיע זמן הטיפול</h3><div class="who">בתחילת עונה, או כל חצי שנה או שנה</div><ul><li>אותו טיפול כמו בפעם הקודמת, באותו מחיר</li><li>קובעים מועד ישר מההודעה</li></ul><div class="eq">800 לקוחות × 10% × ₪350 × 2 עונות<b><span class="num">₪56,000</span> בשנה</b></div></div>
+      <div class="card grp reveal"><h3>האחריות נגמרת בקרוב</h3><div class="who">חודשיים-שלושה לפני סוף האחריות</div><ul><li>תוכנית שירות שנתית: ביקור, בדיקה, ניקוי</li><li>הלקוח נשאר אצלכם גם אחרי היצרן</li></ul><div class="eq">300 התקנות בשנה × 20% × ₪500<b><span class="num">₪30,000</span> בשנה</b></div></div>
+      <div class="card grp reveal"><h3>לא שמעתם מהם הרבה זמן</h3><div class="who">שנה ויותר בלי עבודה</div><ul><li>שאלה פשוטה: עדיין רלוונטי?</li><li>ציוד ישן? הצעה להחלפה</li></ul><div class="eq">1,500 לקוחות × 5% × ₪600<b><span class="num">₪45,000</span></b></div></div>
+      <div class="card grp reveal"><h3>לקוח עסקי או עבודה גדולה</h3><div class="who">רשתות, חברות, עבודות מעל סכום שתקבעו</div><ul><li><b>לא יוצאת הודעה אוטומטית</b></li><li>אתם מקבלים תזכורת להתקשר, עם כל ההיסטוריה</li></ul><div class="eq plain"><b>הקשר האישי נשאר שלכם</b></div></div>
+    </div>
+    <p class="msum">בדוגמה הזו, יחד: <b class="num">₪131,000</b> בשנה, מלקוחות שכבר שילמו לכם פעם.</p>
+  </section>
+
+  <section id="levels">
+    <div class="sec-h"><span class="sec-n">5</span><h2>אתם מחליטים כמה אוטומטי</h2></div>
+    <div class="voices"><q>רק שזה יעבוד הכי אוטומטית שיש</q><q>אני מעדיפה שיחות אישיות. שיהיו לי תזכורות, ואני אבצע</q></div>
+    <div class="levels">
+      <div class="card lv reveal"><span class="step">רמה 1</span><h3>תזכורת אליכם</h3><p>כל בוקר: למי מגיע טיפול, חידוש או שיחה, ומה עשיתם אצלו. אתם מתקשרים.</p><div class="bar"><i class="on"></i><i></i><i></i></div><div class="fit">כשהקשר האישי הוא העסק.</div></div>
+      <div class="card lv reveal"><span class="step">רמה 2</span><h3>שליחה בלחיצה</h3><p>ההודעה כבר כתובה, עם השם שלו ומה שעשיתם אצלו. לוחצים, והיא יוצאת בוואטסאפ או במייל.</p><div class="bar"><i class="on"></i><i class="on"></i><i></i></div><div class="fit">טוב להתחלה: רואים כל הודעה לפני שהיא יוצאת.</div></div>
+      <div class="card lv reveal"><span class="step">רמה 3</span><h3>הכל לבד</h3><p>ההודעות יוצאות בזמן שקבעתם, והתשובות נכנסות לכרטיס. אליכם מגיע רק מי שרוצה לקבוע.</p><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="fit">סוכן קולי שמתקשר? רק אם תרצו.</div></div>
+    </div>
+    <div class="card rules reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div>בכל רמה: פונים רק ללקוחות שכבר עבדו איתכם, ובכל הודעה יש אפשרות הסרה. מי שביקש שלא יפנו אליו לא מקבל יותר כלום. הנתונים נשארים שלכם.</div></div>
+  </section>
+
+  <section id="calc">
+    <div class="sec-h"><span class="sec-n">6</span><h2>כמה זה שווה אצלכם</h2></div>
+    <p class="sec-p">החישוב נעשה בדפדפן. בלחיצה על הכפתור לקביעת שיחה, הנתונים והתוצאה יעברו ל־<bdi>Cal.com</bdi>.</p>
+    <div class="card calc">
+      <div class="cin">
+        <div class="fld">
+          <label for="nN">כמה לקוחות קודמים יש לכם?</label>
+          <div class="help">כל מי שעבד איתכם, גם לפני כמה שנים.</div>
+          <div class="frow"><input type="range" id="rN" min="50" max="10000" step="50" value="1500" aria-label="מספר לקוחות קודמים"><div class="nbox"><input id="nN" inputmode="numeric" value="1,500"></div></div>
+        </div>
+        <div class="fld">
+          <label for="nA">מה העסקה הממוצעת?</label>
+          <div class="help">בשקלים, לעבודה אחת.</div>
+          <div class="frow"><input type="range" id="rA" min="100" max="20000" step="50" value="600" aria-label="עסקה ממוצעת בשקלים"><div class="nbox"><span>₪</span><input id="nA" inputmode="numeric" value="600"></div></div>
+        </div>
+        <div class="fld" style="margin-bottom:6px">
+          <label for="nP">כמה מהם יזמינו שוב, כשפונים אליהם אישית?</label>
+          <div class="help">לא בטוחים? התחילו נמוך. אחרי הסבב הראשון תדעו בדיוק.</div>
+          <div class="frow"><input type="range" id="rP" min="0.5" max="60" step="0.5" value="6" aria-label="אחוז הלקוחות שיזמינו שוב"><div class="nbox"><input id="nP" inputmode="decimal" value="6"><span>%</span></div></div>
+        </div>
+      </div>
+      <div class="cout" aria-live="polite">
+        <div class="olab">הכנסה נוספת מסבב פניות אחד</div>
+        <div class="obig num" id="oRev">₪54,000</div>
+        <div class="osub">מלקוחות שכבר עבדו איתכם, בלי לקנות אף ליד.</div>
+        <div class="orow">
+          <div><small>לקוחות שחוזרים</small><b class="num" id="oCnt">90</b></div>
+          <div><small>כל אחוז נוסף שווה</small><b class="num" id="oPct">₪9,000</b></div>
+        </div>
+        <div class="oyear">פונים כך בכל תחילת עונה, פעמיים בשנה? <b class="num" id="oYear">₪108,000</b> בשנה</div>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <div class="dcap" id="dcap">כל נקודה היא 1% מהלקוחות. הצבועות חוזרות.</div>
+      </div>
+      <div class="cnote">לקוחות × אחוז × עסקה ממוצעת. הכנסה לפני עלויות, להמחשה בלבד.</div>
+    </div>
+
+    <div class="book" id="book">
+      <h2>רוצים לראות את זה על הלקוחות שלכם?</h2>
+      <a class="btn pri" id="bookBtn" href="https://cal.com/meeting-scheduled/returning-customers-call" target="_blank" rel="noopener">לקביעת הדגמה עם אייל ←</a>
+    </div>
+  </section>
+</main>
+<footer><span>לקוחות חוזרים · נבנה על ידי <span dir="ltr">Saturn1</span></span><small>הלקוחות, ההודעות והמספרים בדוגמאות הם להמחשה.</small></footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ils=n=>'₪'+Math.round(n).toLocaleString('en-US');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.15});
+$$('.reveal').forEach(el=>io.observe(el));
+
+/* flow player */
+const SC={
+ book:{branch:'b1',caps:[
+  'שני מזגנים, הותקנו במאי 2023. טיפול אחרון: אפריל 2025, ₪350',
+  '״היי רונית, לפני הקיץ מגיע לשני המזגנים שלך טיפול: ניקוי פילטרים ובדיקה. כמו בפעם הקודמת, ₪350. לקבוע?״',
+  '״כן, אפשר יום שלישי בבוקר?״ היא בוחרת מועד מהזמנים הפנויים',
+  'בכרטיס: טיפול קיץ, יום שלישי 9:00, ₪350. תזכורת יוצאת יום לפני'],
+  last:['עבודה חדשה ביומן','אף אחד לא הרים טלפון. אתם רק מאשרים.']},
+ later:{branch:'b2',caps:[
+  'ספה פינתית, ניקוי במרץ 2025, ₪480',
+  '״היי אבי, עברה כמעט שנה מאז שניקינו את הספה הפינתית. ללקוחות קודמים ₪430. רלוונטי?״',
+  '״כרגע לא, אולי אחרי החגים.״ ההודעה לא לוחצת, רק שואלת מתי',
+  'בכרטיס: לחזור באפריל 2027. ההצעה נשמרת'],
+  last:['חוזרים בדיוק מתי שביקש','אף אחד לא צריך לזכור. ההודעה הבאה יוצאת לבד באפריל.']},
+ you:{branch:'b3',caps:[
+  'מכונת אריזה, נרכשה במרץ 2024. האחריות נגמרת במרץ 2027',
+  '״שלום משה, האחריות על המכונה נגמרת במרץ. לשלוח לך הצעה לחוזה שירות שנתי?״',
+  '״יש לי קודם שאלה על חלק שהתחלף. תתקשרו אליי?״',
+  'בכרטיס: ביקש שיחה. כל ההיסטוריה של המכונה מחכה לכם'],
+  last:['עובר אליכם, עם כל ההקשר','מקבלים התראה: מי, על מה, ומה כבר נאמר. מתקשרים מוכנים.']}
+};
+let cur='book',step=0;
+function setScen(k){cur=k;step=0;$$('#scen [data-s]').forEach(b=>b.classList.toggle('on',b.dataset.s===k));renderFlow()}
+function renderFlow(){const s=SC[cur];const seq=['start','msg',s.branch,'card','office'];
+ $$('#flowSteps [data-k]').forEach(el=>{const i=seq.indexOf(el.dataset.k);el.classList.toggle('lit',i===step);el.classList.toggle('done',i>=0&&i<step)});
+ $$('#flowSteps .v').forEach(w=>w.classList.toggle('on',step>=+w.dataset.on));
+ $('#cap').textContent=step<4?s.caps[step]:s.last[0];
+ if(step===4){$('#lastT').textContent=s.last[0];$('#lastS').textContent=s.last[1]}
+ else{$('#lastT').textContent='אתם רואים ומחליטים';$('#lastS').textContent='אפשר לעצור, לשנות מועד או לטפל אישית.'}}
+const adv=d=>{step=d>0?(step>=4?0:step+1):(step<=0?0:step-1);renderFlow()};
+$$('#scen [data-s]').forEach(b=>b.onclick=e=>{e.stopPropagation();setScen(b.dataset.s)});
+$('#nextStep').onclick=e=>{e.stopPropagation();adv(1)};
+$('#restart').onclick=e=>{e.stopPropagation();step=0;renderFlow()};
+$('#flow').addEventListener('click',e=>{if(e.target.closest('#scen'))return;adv(1)});
+document.addEventListener('keydown',e=>{if(e.target.closest('input'))return;const r=$('#flow').getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+ if(e.key==='ArrowLeft')adv(1);else if(e.key==='ArrowRight')adv(-1)});
+renderFlow();
+
+/* whatsapp chat */
+const CHAT=[
+ ['biz','היי רונית, כאן מהעסק שלכם.','10:02'],
+ ['biz','לפני הקיץ מגיע לשני המזגנים שלך טיפול: ניקוי פילטרים ובדיקה. בפעם הקודמת זה היה באפריל, ₪350.\nלקבוע לך מועד?','10:02',['כן, לקבוע','לא עכשיו','לדבר עם מישהו']],
+ ['cust','כן, לקבוע','10:14'],
+ ['biz','יש שלישי 9:00 או חמישי 14:00. מה מתאים לך?','10:14'],
+ ['cust','שלישי 9:00','10:15'],
+ ['biz','קבענו: יום שלישי 9:00, ₪350. נזכיר לך יום לפני.\nלהסרה מהודעות, כתבו ״הסר״.','10:15'],
+ ['sys','המועד נכנס ליומן שלכם']
+];
+let chatT=[];
+function playChat(){chatT.forEach(clearTimeout);chatT=[];const box=$('#chat');box.innerHTML='';
+ CHAT.forEach((m,i)=>{const el=document.createElement('div');el.className='wb '+m[0];
+  el.textContent=m[1];
+  if(m[3]){const q=document.createElement('div');q.className='qr';m[3].forEach(t=>{const s=document.createElement('span');s.textContent=t;q.appendChild(s)});el.appendChild(q)}
+  if(m[2]){const tk=document.createElement('span');tk.className='tk'+(m[0]==='cust'?' read':'');tk.textContent=m[2]+(m[0]==='cust'?' ✓✓':'');el.appendChild(tk)}
+  box.appendChild(el);chatT.push(setTimeout(()=>el.classList.add('show'),300+i*900))})}
+const chatIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){playChat();chatIO.disconnect()}}),{threshold:.35});
+chatIO.observe($('#chat'));
+$('#waReset').onclick=playChat;
+
+/* calculator */
+const F={N:{min:50,max:10000,def:1500},A:{min:100,max:20000,def:600},P:{min:.5,max:60,def:6}};
+const V={N:1500,A:600,P:6};
+const fmt=(k,v)=>k==='P'?String(+v.toFixed(1)):Math.round(v).toLocaleString('en-US');
+const parse=s=>parseFloat(String(s).replace(/[^\d.]/g,''));
+const dots=$('#dots');for(let i=0;i<100;i++)dots.appendChild(document.createElement('i'));
+function calc(){
+ const back=V.N*V.P/100,rev=back*V.A,per=V.N*V.A/100;
+ $('#oRev').textContent=ils(rev);
+ $('#oCnt').textContent=Math.round(back).toLocaleString('en-US');
+ $('#oPct').textContent=ils(per);
+ $('#oYear').textContent=ils(rev*2);
+ const on=Math.min(100,Math.round(V.P));
+ [...dots.children].forEach((d,i)=>d.classList.toggle('on',i<on));
+ const each=V.N/100;
+ $('#dcap').textContent='כל נקודה היא 1% מהלקוחות, '+(each<10?(+each.toFixed(1)):Math.round(each)).toLocaleString('en-US')+' לקוחות. הצבועות חוזרות.';
+ const sum=ils(rev)+' = '+Math.round(V.N).toLocaleString('en-US')+' × '+fmt('P',V.P)+'% × '+ils(V.A);
+ $('#bookBtn').href='https://cal.com/meeting-scheduled/returning-customers-call?calc='+encodeURIComponent(sum);
+}
+['N','A','P'].forEach(k=>{
+ const r=$('#r'+k),n=$('#n'+k);
+ r.addEventListener('input',()=>{V[k]=+r.value;n.value=fmt(k,V[k]);calc()});
+ n.addEventListener('input',()=>{const v=parse(n.value);if(!isFinite(v)||v<=0)return;V[k]=Math.min(F[k].max,v);r.value=Math.max(+r.min,Math.min(+r.max,V[k]));calc()});
+ n.addEventListener('blur',()=>{let v=parse(n.value);if(!isFinite(v)||v<=0)v=F[k].def;V[k]=Math.max(F[k].min,Math.min(F[k].max,v));n.value=fmt(k,V[k]);r.value=Math.max(+r.min,Math.min(+r.max,V[k]));calc()});
+});
+calc();
+</script>
+</body>
+</html>

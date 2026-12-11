@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en" dir="ltr" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="google" content="notranslate">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<meta name="darkreader-lock">
+<title>Returning customers · Saturn1</title>
+<meta name="description" content="Customers who booked an installation, service or repair will need you again. A personal message at the right time brings repeat work into your calendar.">
+<link rel="alternate" hreflang="he" href="https://saturn1.ai/returning-customers/">
+<link rel="alternate" hreflang="en" href="https://saturn1.ai/returning-customers/en/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Saturn1">
+<meta property="og:title" content="Your next job is already on your customer list">
+<meta property="og:description" content="Customers who booked an installation, service or repair will need you again. How much could that be worth to you? Try the calculator at the end of the page.">
+<meta property="og:url" content="https://saturn1.ai/returning-customers/en/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="/logo.svg">
+<link rel="stylesheet" href="../base.css?v=2">
+<style>
+.brand{color:inherit;text-decoration:none}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.hero{background:radial-gradient(ellipse at 23% 0%,#faeaf0,transparent 38%),radial-gradient(ellipse at 76% 110%,#eaf2ed,transparent 34%),#fff;border-bottom:1px solid var(--line)}
+body{background:var(--bg)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ce607d;outline-offset:3px}
+.btn.pri:hover{background:var(--rose2);border-color:var(--rose2)}
+
+/* sound familiar */
+.pattern{display:flex;gap:14px;align-items:flex-start;padding:18px 22px;margin-bottom:16px;border-color:var(--rose-b);background:var(--rose-t)}
+.pattern b{font-size:20px;font-weight:800;display:block}
+.pattern p{color:#3a3a40;margin-top:4px}
+.heard{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.hc{padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px}
+.hc h3{font-size:18px;font-weight:800}
+.hc blockquote{margin:0;padding:10px 14px;border-inline-start:3px solid var(--rose);background:var(--bg);border-radius:10px;font-size:15.5px;line-height:1.6;color:#2c2c30}
+.hc cite{display:block;font-style:normal;font-size:12.5px;color:var(--muted);margin-top:4px}
+.hc .sys{margin-top:auto;font-size:15px;color:var(--rose2);font-weight:600;padding-top:8px;border-top:1px dashed var(--line)}
+
+/* groups with what they bring */
+.groups.g4{grid-template-columns:repeat(2,1fr)}
+.grp{display:flex;flex-direction:column}
+.grp ul{flex:1}
+.grp .eq{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--bg);font-size:14px;color:var(--muted);line-height:1.6}
+.grp .eq b{display:block;font-size:21px;color:var(--rose2)}
+.grp .eq.plain b{font-size:16px}
+.msum{margin-top:12px;text-align:center;color:var(--muted);font-size:14.5px}
+
+/* levels */
+.voices{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px;padding-inline-start:42px}
+.voices q{quotes:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px;color:#3a3a40}
+.voices q::before{content:"“"}.voices q::after{content:"”"}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lv{padding:20px}
+.lv .step{display:inline-flex;align-items:center;font-size:13.5px;font-weight:700;color:var(--rose);background:var(--rose-t);border:1px solid var(--rose-b);border-radius:999px;padding:3px 12px;margin-bottom:10px}
+.lv h3{font-size:20px;font-weight:800;margin-bottom:6px}
+.lv p{font-size:15.5px;color:#3a3a40}
+.lv .fit{margin-top:12px;font-size:14px;color:var(--muted)}
+.lv .bar{display:flex;gap:4px;margin-top:14px}
+.lv .bar i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+.lv .bar i.on{background:var(--rose)}
+.rules{margin-top:14px;padding:14px 18px;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.rules svg{width:22px;height:22px;flex:none;color:var(--rose);margin-top:2px}
+
+/* WhatsApp on the customer's phone */
+.qr{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.qr span{display:block;text-align:center;color:#1f6fd1;font-weight:600;font-size:13.5px;padding:5px 0;border-top:1px solid #eee}
+.wa .need:first-child{margin-top:0}
+.need ol{margin:6px 0 0;padding-inline-start:20px;line-height:1.75;font-size:15px}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden}
+.cin{padding:24px 24px 18px}
+.cout{padding:24px;background:linear-gradient(160deg,var(--rose-t),#fff 70%);border-inline-start:1px solid var(--line)}
+.fld{margin-bottom:22px}
+.fld label{display:block;font-weight:800;font-size:16.5px;margin-bottom:2px}
+.fld .help{font-size:13.5px;color:var(--muted);margin-bottom:10px}
+.frow{display:flex;align-items:center;gap:14px}
+.frow input[type=range]{flex:1;accent-color:var(--rose);height:28px;cursor:pointer}
+.nbox{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:#fff;padding:0 10px;min-width:132px;direction:ltr}
+.nbox:focus-within{border-color:var(--rose);box-shadow:0 0 0 3px rgba(180,72,97,.14)}
+.nbox input{border:0;outline:0;font:inherit;font-weight:800;font-size:18px;width:100%;padding:9px 2px;background:none;color:var(--ink);text-align:right}
+.nbox span{color:var(--muted);font-weight:700}
+.olab{font-size:14px;font-weight:700;color:var(--muted)}
+.obig{font-size:48px;font-weight:800;color:var(--rose2);line-height:1.1;margin:4px 0 2px;letter-spacing:-.5px}
+.osub{font-size:14.5px;color:var(--muted)}
+.orow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.orow div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.orow b{display:block;font-size:22px;font-weight:800}
+.orow small{font-size:13px;color:var(--muted)}
+.oyear{background:#fff;border:1px solid var(--rose-b);border-radius:12px;padding:10px 12px;font-size:15px}
+.oyear b{color:var(--rose2)}
+.dots{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin-top:16px}
+.dots i{aspect-ratio:1;border-radius:50%;background:#f1dde3;transition:background .25s,transform .25s}
+.dots i.on{background:var(--rose);transform:scale(1.08)}
+.dcap{font-size:13px;color:var(--muted);margin-top:8px}
+.cnote{grid-column:1/-1;padding:12px 24px 16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);background:#fff}
+
+/* booking */
+.book{margin-top:22px;padding:28px 26px;text-align:center;background:#f3e1e6;border:1px solid var(--rose-b);border-radius:20px}
+.book h2{font-size:28px;font-weight:800}
+.book p{color:#3a3a40;margin:6px auto 18px;max-width:560px;font-size:17px}
+.book .btn{font-size:17px;padding:13px 26px}
+.book small{display:block;margin-top:10px;color:var(--muted);font-size:13.5px}
+
+@media(max-width:900px){
+ .heard,.levels,.groups.g4{grid-template-columns:1fr}
+ .voices{padding-inline-start:0}
+ .calc{grid-template-columns:1fr}
+ .cout{border-inline-start:0;border-top:1px solid var(--line)}
+ .obig{font-size:40px}
+}
+@media(max-width:560px){
+ .hero{padding:24px 0 28px}
+ .cta .btn{padding:11px 12px;font-size:16px}
+ .nbox{min-width:104px}
+ .cin,.cout{padding:20px 16px}
+ .frow{gap:10px}
+ .book{padding:24px 16px}
+ .book h2{font-size:23px}
+}
+.language-switch{color:var(--rose2);font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;padding:8px 4px}
+.language-switch:hover{text-decoration:underline}
+.brand span{line-height:1.25}
+@media(max-width:500px){.brand span{font-size:15px}}
+</style>
+  <script defer src="https://reach.meeting-scheduled.com/site-analytics/track.js"></script>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <a class="brand" href="/" aria-label="Saturn1 home"><img src="/logo.svg" width="30" height="30" alt=""><span>Returning customers · <span dir="ltr">Saturn1</span></span></a>
+  <a class="language-switch" href="/returning-customers/" hreflang="he" lang="he">עברית</a>
+</div></div>
+
+<header class="hero"><div class="wrap hero-one">
+  <h1>Your next job <br><span>is already on your customer list</span></h1>
+  <p class="lead">Customers who booked an installation, service or repair will need you again. The system knows when to follow up and sends a personal message on your behalf based on the work you did. New jobs appear in your calendar without anyone in the office having to go through a spreadsheet.</p>
+  <div class="chips">
+    <span class="chip">Based on <b>the work you did</b> for each customer</span>
+    <span class="chip">Personal <b>WhatsApp</b> messages instead of SMS</span>
+    <span class="chip">You <b>decide</b> how much to automate</span>
+  </div>
+  <div class="cta"><a class="btn pri" href="#calc">Revenue calculator</a><a class="btn" href="#whatsapp">WhatsApp demo</a></div>
+</div></header>
+
+<main class="wrap">
+  <section id="whatsapp">
+    <div class="sec-h"><span class="sec-n">1</span><h2>What does the customer see on WhatsApp?</h2></div>
+    <p class="sec-p">Ronit gets a reminder to service her air conditioners and picks a time in the chat.</p>
+    <div class="wa">
+      <div>
+        <div class="wa-ctl"><button class="btn sm" id="waReset" type="button">Replay</button></div>
+        <div class="phone reveal"><div class="screen"><div class="wa-top"><i>Y</i><div>Your business<small>Business account</small></div></div><div class="chat" id="chat"></div></div></div>
+      </div>
+      <div>
+        <div class="card need reveal"><b>What happens behind the scenes</b>
+          <ul>
+            <li>The message draws on your records of the work, the date and the price.</li>
+            <li>Customers reply with a tap or in their own words. Their response goes into their record.</li>
+            <li>Anyone who hasn’t replied gets just one more reminder.</li>
+            <li>After the job, the customer receives a thank-you message and a request for a Google review.</li>
+          </ul></div>
+        <div class="card need reveal"><b>How to get started</b>
+          <ol>
+            <li>Send your customer list as an Excel file or connect your existing software.</li>
+            <li>Tell us what you offer and how much you charge.</li>
+            <li>Review the messages for your own customers and approve them before anything goes out.</li>
+          </ol></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="heard">
+    <div class="sec-h"><span class="sec-n">2</span><h2>Sound familiar?</h2></div>
+    <p class="sec-p">Here’s how service company owners and office managers described following up with past customers.</p>
+    <div class="card pattern reveal">
+      <div style="color:var(--rose)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 7h10M7 12h10M7 17h6"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></div>
+      <div><b>Bring back the people who have already paid you.</b><p>Over the years, you’ve served hundreds or thousands of customers. Nobody in the office has time to go through the list, so customers book with whoever reaches them first.</p></div>
+    </div>
+    <div class="heard">
+      <div class="card hc reveal">
+        <h3>No time to go through Excel</h3>
+        <blockquote>Every month I open the report and check who’s had a service, who hasn’t and whose insurance needs renewing.<cite>Service manager, air conditioning company</cite></blockquote>
+        <div class="sys">Every morning you have a list of who’s due for what and what you did for them last time.</div>
+      </div>
+      <div class="card hc reveal">
+        <h3>Reach each customer when it matters</h3>
+        <blockquote>Two or three months before the warranty runs out, I want to call the customer and say, “Here’s what I can offer you.”<cite>Service manager, air conditioning company</cite></blockquote>
+        <div class="sys">Each customer hears from you when a season starts, a warranty ends or a service is due.</div>
+      </div>
+      <div class="card hc reveal">
+        <h3>Make the message personal</h3>
+        <blockquote>I delete those texts. WhatsApp is harder to ignore. It feels more personal.<cite>Service manager, air conditioning company</cite></blockquote>
+        <div class="sys">A WhatsApp message uses their name and mentions the work you did. Email is the backup.</div>
+      </div>
+      <div class="card hc reveal">
+        <h3>Keep the customer with you</h3>
+        <blockquote>When the manufacturer’s warranty expires, we can offer a service that includes a visit, an inspection and filter cleaning.<cite>Owner, air conditioning company</cite></blockquote>
+        <div class="sys">Offer a service plan after the warranty expires, a discount on another unit or a replacement for older equipment.</div>
+      </div>
+    </div>
+    <p class="sim">These quotes come from real conversations. They have been shortened and anonymised.</p>
+  </section>
+
+  <section id="flow">
+    <div class="sec-h"><span class="sec-n">3</span><h2>One message takes you from the last job to the next</h2></div>
+    <p class="sec-p">Choose a customer response, then click to advance.</p>
+    <div class="card player">
+      <div class="scen" id="scen">
+        <button data-s="book" class="on">Books a service · Air conditioning</button>
+        <button data-s="later">Not now · Cleaning</button>
+        <button data-s="you">Wants a call · Machinery</button>
+        <button class="pp" id="restart">Replay</button>
+        <button class="btn pri sm" id="nextStep">Next step →</button>
+      </div>
+      <div class="flow2" id="flowSteps">
+        <div class="nd start" data-k="start"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><span class="kick">Starting point</span><h3>You’ve done work for this customer</h3><p>The system knows what you did, when, how much you charged and what’s due next.</p></div>
+        <div class="v" data-on="1"></div>
+        <div class="nd" data-k="msg"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg></div><h3>A personal WhatsApp message</h3><p>It comes from your business, addresses the customer by name and mentions the previous job.</p></div>
+        <div class="v split" data-on="2"></div>
+        <div class="split-label">Three possible replies</div>
+        <div class="lanes2">
+          <div class="lane2" data-k="b1" style="--c:var(--green)"><span class="ltag">Ready to book</span><div class="lc"><h4>The customer picks a time</h4><p>They choose from your available slots directly in the message.</p></div></div>
+          <div class="lane2" data-k="b2" style="--c:#9d8a91"><span class="ltag">Not now</span><div class="lc"><h4>Follow up when they ask</h4><p>The next reminder is scheduled automatically, with no pressure.</p></div></div>
+          <div class="lane2" data-k="b3" style="--c:var(--purple)"><span class="ltag">Needs your help</span><div class="lc"><h4>Over to your team</h4><p>You get the question, complaint or larger job request along with the full conversation.</p></div></div>
+        </div>
+        <div class="v" data-on="3"></div>
+        <div class="nd rec" data-k="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h6l2 2h10v10H3z"/></svg></div><h3>The customer record updates automatically</h3><p>It shows what you sent, how the customer replied and what happens next.</p></div>
+        <div class="v" data-on="4"></div>
+        <div class="nd" data-k="office"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3 id="lastT"></h3><p id="lastS"></p></div>
+      </div>
+      <div class="cap" id="cap"></div>
+      <div class="hint">Click anywhere in this area or use the arrow keys to move between steps.</div>
+    </div>
+  </section>
+
+  <section id="groups">
+    <div class="sec-h"><span class="sec-n">4</span><h2>Who gets which offer and how much revenue it could bring in</h2></div>
+    <p class="sec-p">Each offer is based on your customer records. These figures are examples. Use the calculator below for your own numbers.</p>
+    <div class="groups g4">
+      <div class="card grp reveal"><h3>Time for a service</h3><div class="who">At the start of the season, every six months or once a year</div><ul><li>The same service as last time, at the same price</li><li>Book directly from the message</li></ul><div class="eq">800 customers × 10% × ₪350 × 2 seasons<b><span class="num">₪56,000</span> a year</b></div></div>
+      <div class="card grp reveal"><h3>Warranty ending soon</h3><div class="who">Two to three months before the warranty expires</div><ul><li>Annual service plan covering a visit, inspection and cleaning</li><li>Keep the customer after the manufacturer’s warranty ends</li></ul><div class="eq">300 installations a year × 20% × ₪500<b><span class="num">₪30,000</span> a year</b></div></div>
+      <div class="card grp reveal"><h3>You haven’t heard from them in a while</h3><div class="who">A year or more since the last job</div><ul><li>Ask a simple question. Are they still interested?</li><li>Older equipment? Offer a replacement.</li></ul><div class="eq">1,500 customers × 5% × ₪600<b><span class="num">₪45,000</span></b></div></div>
+      <div class="card grp reveal"><h3>Business customer or large job</h3><div class="who">Chains, companies and jobs above a threshold you set</div><ul><li><b>No automatic message goes out</b></li><li>You get a reminder to call, along with the full history</li></ul><div class="eq plain"><b>You keep the personal relationship</b></div></div>
+    </div>
+    <p class="msum">Together, these examples add up to <b class="num">₪131,000</b> a year from customers who have already paid you.</p>
+  </section>
+
+  <section id="levels">
+    <div class="sec-h"><span class="sec-n">5</span><h2>You decide how much to automate</h2></div>
+    <div class="voices"><q>I just want it to run as automatically as possible</q><q>I prefer personal calls. Give me reminders and I’ll make the calls</q></div>
+    <div class="levels">
+      <div class="card lv reveal"><span class="step">Level 1</span><h3>A reminder for your team</h3><p>Each morning, see who’s due for a service, renewal or call and what you did for them. You make the call.</p><div class="bar"><i class="on"></i><i></i><i></i></div><div class="fit">For businesses built on personal contact.</div></div>
+      <div class="card lv reveal"><span class="step">Level 2</span><h3>Send with one click</h3><p>The message already includes the customer’s name and the work you did. Click to send it by WhatsApp or email.</p><div class="bar"><i class="on"></i><i class="on"></i><i></i></div><div class="fit">A good way to start. Review every message before it goes out.</div></div>
+      <div class="card lv reveal"><span class="step">Level 3</span><h3>Fully automatic</h3><p>Messages go out when you choose, and replies go into the customer record. Only customers ready to book reach your team.</p><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i></div><div class="fit">You can also choose to have a voice agent call.</div></div>
+    </div>
+    <div class="card rules reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><div>At every level, you contact only past customers. Every message includes an opt-out. Anyone who opts out receives no further messages. Your data stays yours.</div></div>
+  </section>
+
+  <section id="calc">
+    <div class="sec-h"><span class="sec-n">6</span><h2>How much could this be worth to you?</h2></div>
+    <p class="sec-p">The calculation runs in your browser. Clicking the booking button sends your inputs and the result to <bdi>Cal.com</bdi>.</p>
+    <div class="card calc">
+      <div class="cin">
+        <div class="fld">
+          <label for="nN">How many past customers do you have?</label>
+          <div class="help">Include everyone you’ve worked with, even years ago.</div>
+          <div class="frow"><input type="range" id="rN" min="50" max="10000" step="50" value="1500" aria-label="Number of past customers"><div class="nbox"><input id="nN" inputmode="numeric" value="1,500"></div></div>
+        </div>
+        <div class="fld">
+          <label for="nA">What’s your average job worth?</label>
+          <div class="help">In shekels, per job.</div>
+          <div class="frow"><input type="range" id="rA" min="100" max="20000" step="50" value="600" aria-label="Average job value in shekels"><div class="nbox"><span>₪</span><input id="nA" inputmode="numeric" value="600"></div></div>
+        </div>
+        <div class="fld" style="margin-bottom:6px">
+          <label for="nP">What percentage will book again after a personal message?</label>
+          <div class="help">Unsure? Start low. You’ll know the actual rate after the first round.</div>
+          <div class="frow"><input type="range" id="rP" min="0.5" max="60" step="0.5" value="6" aria-label="Percentage of customers who will book again"><div class="nbox"><input id="nP" inputmode="decimal" value="6"><span>%</span></div></div>
+        </div>
+      </div>
+      <div class="cout" aria-live="polite">
+        <div class="olab">Additional revenue from one round of messages</div>
+        <div class="obig num" id="oRev">₪54,000</div>
+        <div class="osub">From customers you’ve already worked with, without buying a single lead.</div>
+        <div class="orow">
+          <div><small>Returning customers</small><b class="num" id="oCnt">90</b></div>
+          <div><small>Each extra percentage point is worth</small><b class="num" id="oPct">₪9,000</b></div>
+        </div>
+        <div class="oyear">Reaching out at the start of each season, twice a year? <b class="num" id="oYear">₪108,000</b> a year</div>
+        <div class="dots" id="dots" aria-hidden="true"></div>
+        <div class="dcap" id="dcap">Each dot represents 1% of your customers. Coloured dots show those who return.</div>
+      </div>
+      <div class="cnote">Customers × return rate × average job value. Illustrative revenue before costs.</div>
+    </div>
+
+    <div class="book" id="book">
+      <h2>Want to see how this would work with your customers?</h2>
+      <a class="btn pri" id="bookBtn" href="https://cal.com/meeting-scheduled/returning-customers-call" target="_blank" rel="noopener">Book a demo with Eyal →</a>
+    </div>
+  </section>
+</main>
+<footer><span>Returning customers · Built by <span dir="ltr">Saturn1</span></span><small>The customers, messages and figures shown are illustrative.</small></footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ils=n=>'₪'+Math.round(n).toLocaleString('en-US');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.15});
+$$('.reveal').forEach(el=>io.observe(el));
+
+/* flow player */
+const SC={
+ book:{branch:'b1',caps:[
+  'Two air conditioners installed in May 2023. Last service in April 2025 for ₪350.',
+  '“Hi Ronit, your two air conditioners are due for a filter clean and check before summer. It’s ₪350, just like last time. Shall we book you in?”',
+  '“Yes, could we do Tuesday morning?” She chooses an available slot.',
+  'The record shows a summer service on Tuesday at 9:00 for ₪350. A reminder goes out the day before.'],
+  last:['A new job in your calendar','Nobody had to make a call. You just confirm the booking.']},
+ later:{branch:'b2',caps:[
+  'Corner sofa cleaned in March 2025 for ₪480.',
+  '“Hi Avi, it’s been almost a year since we cleaned your corner sofa. It’s ₪430 for returning customers. Interested?”',
+  '“Not right now, maybe after the holidays.” The message simply asks when to follow up.',
+  'The offer is saved in the record with a follow-up in April 2027.'],
+  last:['Follow up exactly when the customer asked','Nobody has to remember. The next message goes out automatically in April.']},
+ you:{branch:'b3',caps:[
+  'Packaging machine purchased in March 2024. The warranty expires in March 2027.',
+  '“Hello Moshe, the warranty on your machine expires in March. Shall I send you a quote for an annual service contract?”',
+  '“I have a question about a part that was replaced. Could you call me first?”',
+  'The record shows a callback request. The full machine history is ready for you.'],
+  last:['Your team gets the full context','You get an alert with the customer’s name, the subject and the conversation so far. You’re ready to call.']}
+};
+let cur='book',step=0;
+function setScen(k){cur=k;step=0;$$('#scen [data-s]').forEach(b=>b.classList.toggle('on',b.dataset.s===k));renderFlow()}
+function renderFlow(){const s=SC[cur];const seq=['start','msg',s.branch,'card','office'];
+ $$('#flowSteps [data-k]').forEach(el=>{const i=seq.indexOf(el.dataset.k);el.classList.toggle('lit',i===step);el.classList.toggle('done',i>=0&&i<step)});
+ $$('#flowSteps .v').forEach(w=>w.classList.toggle('on',step>=+w.dataset.on));
+ $('#cap').textContent=step<4?s.caps[step]:s.last[0];
+ if(step===4){$('#lastT').textContent=s.last[0];$('#lastS').textContent=s.last[1]}
+ else{$('#lastT').textContent='You review and decide';$('#lastS').textContent='You can pause, reschedule or handle it personally.'}}
+const adv=d=>{step=d>0?(step>=4?0:step+1):(step<=0?0:step-1);renderFlow()};
+$$('#scen [data-s]').forEach(b=>b.onclick=e=>{e.stopPropagation();setScen(b.dataset.s)});
+$('#nextStep').onclick=e=>{e.stopPropagation();adv(1)};
+$('#restart').onclick=e=>{e.stopPropagation();step=0;renderFlow()};
+$('#flow').addEventListener('click',e=>{if(e.target.closest('#scen'))return;adv(1)});
+document.addEventListener('keydown',e=>{if(e.target.closest('input'))return;const r=$('#flow').getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+ if(e.key==='ArrowRight')adv(1);else if(e.key==='ArrowLeft')adv(-1)});
+renderFlow();
+
+/* whatsapp chat */
+const CHAT=[
+ ['biz','Hi Ronit, it’s Your Business here.','10:02'],
+ ['biz','Your two air conditioners are due for a filter clean and check before summer. We last serviced them in April for ₪350.\nShall I book you in?','10:02',['Yes, book a time','Not now','Talk to someone']],
+ ['cust','Yes, book a time','10:14'],
+ ['biz','We have Tuesday at 9:00 or Thursday at 14:00. Which works for you?','10:14'],
+ ['cust','Tuesday at 9:00','10:15'],
+ ['biz','You’re booked for Tuesday at 9:00 for ₪350. We’ll remind you the day before.\nReply “STOP” to opt out.','10:15'],
+ ['sys','The appointment is in your calendar']
+];
+let chatT=[];
+function playChat(){chatT.forEach(clearTimeout);chatT=[];const box=$('#chat');box.innerHTML='';
+ CHAT.forEach((m,i)=>{const el=document.createElement('div');el.className='wb '+m[0];
+  el.textContent=m[1];
+  if(m[3]){const q=document.createElement('div');q.className='qr';m[3].forEach(t=>{const s=document.createElement('span');s.textContent=t;q.appendChild(s)});el.appendChild(q)}
+  if(m[2]){const tk=document.createElement('span');tk.className='tk'+(m[0]==='cust'?' read':'');tk.textContent=m[2]+(m[0]==='cust'?' ✓✓':'');el.appendChild(tk)}
+  box.appendChild(el);chatT.push(setTimeout(()=>el.classList.add('show'),300+i*900))})}
+const chatIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){playChat();chatIO.disconnect()}}),{threshold:.35});
+chatIO.observe($('#chat'));
+$('#waReset').onclick=playChat;
+
+/* calculator */
+const F={N:{min:50,max:10000,def:1500},A:{min:100,max:20000,def:600},P:{min:.5,max:60,def:6}};
+const V={N:1500,A:600,P:6};
+const fmt=(k,v)=>k==='P'?String(+v.toFixed(1)):Math.round(v).toLocaleString('en-US');
+const parse=s=>parseFloat(String(s).replace(/[^\d.]/g,''));
+const dots=$('#dots');for(let i=0;i<100;i++)dots.appendChild(document.createElement('i'));
+function calc(){
+ const back=V.N*V.P/100,rev=back*V.A,per=V.N*V.A/100;
+ $('#oRev').textContent=ils(rev);
+ $('#oCnt').textContent=Math.round(back).toLocaleString('en-US');
+ $('#oPct').textContent=ils(per);
+ $('#oYear').textContent=ils(rev*2);
+ const on=Math.min(100,Math.round(V.P));
+ [...dots.children].forEach((d,i)=>d.classList.toggle('on',i<on));
+ const each=V.N/100;
+ $('#dcap').textContent='Each dot represents 1% of your customers, or '+(each<10?(+each.toFixed(1)):Math.round(each)).toLocaleString('en-US')+' customers. Coloured dots show those who return.';
+ const sum=ils(rev)+' = '+Math.round(V.N).toLocaleString('en-US')+' × '+fmt('P',V.P)+'% × '+ils(V.A);
+ $('#bookBtn').href='https://cal.com/meeting-scheduled/returning-customers-call?calc='+encodeURIComponent(sum);
+}
+['N','A','P'].forEach(k=>{
+ const r=$('#r'+k),n=$('#n'+k);
+ r.addEventListener('input',()=>{V[k]=+r.value;n.value=fmt(k,V[k]);calc()});
+ n.addEventListener('input',()=>{const v=parse(n.value);if(!isFinite(v)||v<=0)return;V[k]=Math.min(F[k].max,v);r.value=Math.max(+r.min,Math.min(+r.max,V[k]));calc()});
+ n.addEventListener('blur',()=>{let v=parse(n.value);if(!isFinite(v)||v<=0)v=F[k].def;V[k]=Math.max(F[k].min,Math.min(F[k].max,v));n.value=fmt(k,V[k]);r.value=Math.max(+r.min,Math.min(+r.max,V[k]));calc()});
+});
+calc();
+</script>
+</body>
+</html>

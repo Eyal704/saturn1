@@ -1,0 +1,52 @@
+
+html{scroll-behavior:smooth;scroll-padding-top:90px}html[lang=he] body{font-family:Heebo,Arial,sans-serif;letter-spacing:0}html[lang=he] h1,html[lang=he] h2{letter-spacing:-.025em}.funnel-hero{padding:72px 0 42px;text-align:center}.funnel-hero h1{max-width:1000px;margin:18px auto;font-size:clamp(34px,4.5vw,62px);line-height:1.12}.funnel-hero .lede{max-width:800px;margin:22px auto 0;font-size:19px;line-height:1.7}.funnel-hero .for-line{max-width:740px;margin:18px auto;color:var(--muted);font-size:14px}.funnel-hero .hero-cta,.final .hero-cta{justify-content:center}.text-link{font-weight:600;color:var(--rose);text-underline-offset:5px}.watch-block{max-width:1050px;margin:0 auto 70px}.watch-heading{max-width:790px;margin:0 auto 24px;text-align:center}.watch-heading h2{font-size:28px}.watch-heading p{font-size:15px;color:var(--muted);line-height:1.65;margin-top:10px}.video-shell{border:1px solid var(--border);border-radius:18px;overflow:hidden;background:#f5f4f0;box-shadow:0 16px 45px #1c1c1e0c}.video-shell video{display:block;width:100%;aspect-ratio:16/9}.video-note{text-align:center;font-size:12px;color:var(--muted);margin-top:12px}.watch-links{display:flex;justify-content:center;align-items:center;gap:24px;flex-wrap:wrap;margin-top:22px}.fit-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}.fit-panel{border:1px solid var(--border);background:white;padding:30px;border-radius:20px}.fit-panel ul{padding-inline-start:20px;margin-top:20px}.fit-panel li{margin:13px 0;font-size:15px;line-height:1.6}.sector-note{font-size:14px;line-height:1.7;color:var(--muted);margin-top:22px;max-width:840px}.section-head{max-width:850px;margin-bottom:30px}.section-head .subtitle{margin-top:16px}.offer-section{background:#fff9fa}.offer-section .fu{max-width:760px}.about-photo img{max-height:360px;object-fit:cover;object-position:center 20%;border-radius:18px}.about{grid-template-columns:260px 1fr!important;max-width:950px}.about-copy p{line-height:1.75}.faq{max-width:900px}.final h2{max-width:850px;margin:auto}.final .subtitle{margin:18px auto}.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c9536e;outline-offset:5px}input{max-width:100%}.fu-pick-s{max-width:100%}
+@media(max-width:700px){.funnel-hero{padding:36px 0}.funnel-hero h1{font-size:35px}.funnel-hero .lede{font-size:17px}.watch-heading h2{font-size:23px}.fit-grid,.about{grid-template-columns:1fr!important;gap:26px}.about-photo{max-width:210px}.watch-block{margin-bottom:42px}.nav-inner .logo-by{display:none}.nav-right{gap:12px}.nav-right .btn{font-size:11px;padding:10px}.logo{font-size:16px}.section{padding:50px 0}.section h2{font-size:29px}.hero-cta{gap:20px}.watch-links{gap:18px}.video-shell{border-radius:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.funnel-hero h1{text-wrap:balance}
+@media(max-width:700px){.funnel-hero h1{font-size:32px}.funnel-hero{padding-top:30px;padding-bottom:28px}.watch-heading p{font-size:14px}}
+/* Keep the first decision focused on the demonstration. */
+.funnel-hero .lede{max-width:745px;color:#55555a;font-size:19px;line-height:1.7}
+.funnel-hero .hero-cta{margin-top:24px}.nav-right .btn-outline{border-color:#e4d5d9;color:#8f344a;background:white}
+.watch-heading h2{font-size:23px;line-height:1.35}.watch-heading p{margin-top:8px}
+.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:30px}
+.proof-grid .pain{padding:0 22px;background:transparent;border:0;border-radius:0;box-shadow:none;border-inline-start:2px solid #e8d6dc}
+.proof-grid .num{display:none}.proof-grid h3{font-size:17px;margin:0 0 8px}.proof-grid p{font-size:14px;line-height:1.65;color:#66666b}
+.watch-links{margin-top:28px}.offer-section .section-head{max-width:790px}.sector-note{color:#65656b}.fit-panel ul{margin-bottom:0}
+@media(max-width:700px){.funnel-hero .lede{font-size:17px}.watch-heading h2{font-size:21px}.proof-grid{grid-template-columns:1fr;gap:18px;margin-top:24px}.proof-grid .pain{padding:0 16px}.proof-grid h3{font-size:16px;margin-bottom:4px}.nav-right .btn-outline{max-width:145px;line-height:1.3;text-align:center}.nav-inner .logo{font-size:15px}.watch-block{margin-bottom:40px}}
+
+.video-shell{position:relative}.video-play{position:absolute;top:12px;left:12px;z-index:1;background:#252525;color:white;border:0;border-radius:999px;padding:10px 15px;font:inherit;font-size:14px;font-weight:600;line-height:1.3;cursor:pointer;box-shadow:0 3px 12px #0002}.video-play[hidden]{display:none!important}.video-play:hover{background:#9d344e;color:white}.video-play:focus-visible{outline:3px solid #b74460;outline-offset:4px}
+@media(max-width:700px){.video-shell video{aspect-ratio:4/5;width:100%;height:auto;object-fit:contain}.video-play{top:8px;left:8px;font-size:12px;padding:8px 12px}}
+
+@media(max-width:700px){.funnel-hero .hero-cta{display:none}.watch-heading{display:block;margin-bottom:12px}.watch-heading h2{display:none}.watch-heading p{font-size:13px;margin:0}.funnel-hero{padding-bottom:22px}.watch-links{margin-top:18px}.watch-links .btn{width:100%;text-align:center}.funnel-hero .lede{margin-top:18px}}
+
+
+/* Shared reading widths and a compact introduction to the centered video. */
+.funnel-hero{padding:42px 0 24px}
+.funnel-hero h1{max-width:980px;font-size:clamp(32px,3.5vw,50px);line-height:1.18;margin:14px auto 18px}
+.funnel-hero .lede{max-width:680px;font-size:18px;line-height:1.65;margin:0 auto;text-align:start}
+.funnel-hero .eyebrow{text-transform:none;letter-spacing:.02em}
+.funnel-hero .hero-cta{display:none}
+.watch-block{max-width:1008px;margin-bottom:56px}
+.watch-heading{margin-bottom:16px}.watch-heading h2{display:none}.watch-heading p{margin:0;font-size:14px}
+.watch-block .video-shell{width:100%;max-width:960px;margin-inline:auto}
+.watch-block .video-note{max-width:none;text-align:center}
+.section>.container{max-width:1040px}
+.section-head .subtitle,.about-copy p{line-height:1.7}
+.offer-section .section-head{max-width:760px;margin-inline:auto;text-align:start}
+.offer-section>.container>.sector-note{max-width:760px;margin-inline:auto}
+.offer-section .fu,.offer-section .fu-done{max-width:760px;margin-inline:auto}
+.offer-section .fu .cta-note{max-width:none}
+#faq .section-head,#faq .faq{max-width:840px;margin-inline:auto;text-align:start}
+.fit-grid{gap:40px;align-items:start}
+.final .subtitle{max-width:680px}
+@media(max-width:700px){
+.funnel-hero{padding:26px 0 20px}
+.funnel-hero h1{font-size:30px;line-height:1.2;margin:12px auto 16px}
+.funnel-hero .lede{font-size:16px;line-height:1.65;margin:0 auto;max-width:36em}
+.watch-heading{margin-bottom:12px}.watch-heading p{font-size:12px;line-height:1.6}
+.watch-block{margin-bottom:40px}.watch-block .video-note{font-size:11px;line-height:1.6}
+.section{padding:44px 0}.section h2{font-size:27px;line-height:1.3;text-wrap:balance}
+.fit-grid{gap:26px}.fit-panel{padding:24px}
+.offer-section .fu{padding:16px}
+}
