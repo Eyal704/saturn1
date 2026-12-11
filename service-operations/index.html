@@ -40,27 +40,11 @@
     <header>
       <div class="wrap bar">
         <a href="/" class="brand" aria-label="Saturn1 home"
-          ><img src="/assets/company-mark.svg" width="28" height="28" alt="" />Saturn1</a
+          ><img src="/assets/saturn1-logo.png" class="brand-logo" width="242" height="34" alt="Saturn1" /></a
         >
-        <nav class="links" aria-label="Main navigation">
-          <a href="/#solutions">Solutions</a>
-          <a href="/#how-we-work">How we work</a>
-          <a href="/#about">Company</a>
-          <a href="#contact">Contact</a>
-        </nav>
         <div class="actions">
           <a href="/service-operations/he/" lang="he" hreflang="he">עברית</a
-          ><a href="https://reach.meeting-scheduled.com" class="desktop-login">Client login</a>
-          <details class="mobile-menu">
-            <summary>Menu</summary>
-            <nav aria-label="Mobile navigation">
-              <a href="/#solutions">Solutions</a>
-              <a href="/#how-we-work">How we work</a>
-              <a href="/#about">Company</a>
-              <a href="#contact">Contact</a>
-              <a href="https://reach.meeting-scheduled.com">Client login</a>
-            </nav>
-          </details>
+          ><a href="https://reach.meeting-scheduled.com" >Login</a>
         </div>
       </div>
     </header>
@@ -205,7 +189,7 @@
     <footer>
       <div class="wrap foot">
         <a href="/" class="brand" aria-label="Saturn1 home"
-          ><img src="/assets/company-mark.svg" width="28" height="28" alt="" />Saturn1</a
+          ><img src="/assets/saturn1-logo.png" class="brand-logo" width="242" height="34" alt="Saturn1" /></a
         >
         <nav aria-label="Footer navigation">
           <a href="/service-operations/">Service operations</a
@@ -218,7 +202,7 @@
       </div>
     </footer>
     <script>
-      const menu = document.querySelector(".mobile-menu");
+      const menu = document.querySelector(".mobile-menu") || document.createElement("details");
       menu.addEventListener("click", (event) => {
         if (event.target.closest("a")) menu.open = false;
       });
