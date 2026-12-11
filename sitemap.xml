@@ -2,22 +2,102 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://saturn1.ai/</loc>
-    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://saturn1.ai/he/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/outbound/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/outbound/he/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/field-service/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/field-service/he/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/aftermarket/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/aftermarket/he/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/receptionist/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/pricing/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/15mincall/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/service-operations/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/service-operations/he/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/inspection-quality/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/inspection-quality/he/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/revenue-operations/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/revenue-operations/he/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/eyal/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/eyal/projects/meetingscheduled/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/eyal/projects/ai-voice-agent/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/eyal/projects/speed-dialer/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://saturn1.ai/eyal/projects/crm-revenue-systems/</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://saturn1.ai/contact/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://saturn1.ai/privacy/</loc>
-    <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://saturn1.ai/terms/</loc>
-    <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 </urlset>

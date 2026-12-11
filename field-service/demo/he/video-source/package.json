@@ -1,0 +1,16 @@
+{
+  "name": "fire-inspection-walkthrough",
+  "private": true,
+  "scripts": {
+    "capture": "node capture.cjs",
+    "render": "cd ../../video-source && npm run render:he"
+  },
+  "dependencies": {
+    "remotion": "4.0.516",
+    "@remotion/cli": "4.0.516",
+    "@remotion/captions": "4.0.516",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "playwright": "1.58.2"
+  }
+}
