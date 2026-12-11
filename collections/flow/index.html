@@ -596,7 +596,7 @@ button.hero-film{width:100%;padding:0;border:0;background:#000;cursor:pointer;fo
   b.addEventListener('click',function(){
     var w=document.createElement('div'); w.className='hero-film playing'; w.id='film';
     w.innerHTML='<video controls autoplay playsinline preload="auto" controlslist="nodownload" draggable="false" oncontextmenu="return false" poster="../paid-cover.jpg?v=13" aria-label="הסרטון של Paid">'
-      +'<source src="../film.mp4?v=15" type="video/mp4">'
+      +'<source src="../film.mp4?v=16" type="video/mp4">'
       +'<track kind="captions" label="עברית" srclang="he" src="../film-he.vtt?v=13"></video>';
     b.replaceWith(w);
     var v=w.querySelector('video'); var pr=v.play(); if(pr&&pr.catch) pr.catch(function(){});
