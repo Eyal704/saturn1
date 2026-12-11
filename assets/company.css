@@ -186,6 +186,23 @@ footer { padding: 2.25rem 0; }
 }
 
 /* Saturn1 (11.12.2026): logo from the brand image; whole page 10% smaller on desktop */
-.brand img.brand-logo { width: auto; height: 34px; }
-@media (max-width: 860px) { .brand img.brand-logo { height: 26px; } }
+.brand img.brand-logo { width: auto; height: 27px; }
+@media (max-width: 860px) { .brand img.brand-logo { height: 21px; } }
 @media (min-width: 900px) { html { zoom: .9; } }
+
+/* Saturn1 rose (11.12.2026): a little more of the Saturn1 palette, success states stay green */
+:root { --ink: #1f1219; --muted: #6e5560; --paper: #fdf4f6; --line: rgba(124,31,51,.12); --wine: #7c1f33; --rose-deep: #a83d59; --rose-100: #fce7ec; --rose-200: #fad4dc; }
+body { background: radial-gradient(110% 60% at 80% -4%, var(--rose-100) 0%, var(--rose-tint) 30%, #fff 62%) no-repeat, #fff; }
+header { background: rgba(255,250,251,.94); }
+.hero { background: radial-gradient(ellipse at 23% 0%, var(--rose-200), transparent 40%), radial-gradient(ellipse at 76% 110%, var(--rose-100), transparent 36%), #fffafb; }
+h2 { color: var(--wine); }
+.band { border-top-color: var(--line); }
+.button { border: 0; background: linear-gradient(135deg, var(--wine) 0%, var(--rose-deep) 52%, #c9536e 100%); box-shadow: 0 14px 30px -14px rgba(201,83,110,.6); }
+.button:hover { background: linear-gradient(135deg, #5e1626 0%, var(--wine) 50%, var(--rose-deep) 100%); }
+.textlink, .domain .product-link { color: var(--rose-deep); }
+.domain-icon { background: var(--rose-tint); color: var(--wine); }
+.domain:nth-child(3) .domain-icon, .domain:nth-child(5) .domain-icon { background: var(--rose-100); color: var(--rose-deep); }
+.domain { box-shadow: 0 4px 16px rgba(124,31,51,.05); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { .domain:hover { box-shadow: 0 16px 34px -14px rgba(124,31,51,.28); } }
+.case summary::after { border-color: var(--rose-deep); }
+.case summary:hover .case-title { color: var(--rose-deep); }
